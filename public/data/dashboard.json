@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "mock_data": false,
-  "generated_at": "2026-12-12T11:22:41.515954+00:00",
+  "generated_at": "2026-12-15T15:35:11.571432+00:00",
   "dashboard_title": "AI 반도체 투자 대시보드",
   "market_cards": [
     {
@@ -9,28 +9,12 @@
       "name": "KOSPI",
       "ticker": "KOSPI",
       "currency": "KRW",
-      "latest_date": "2026-12-11",
-      "value": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.3591,
-      "period_change_pct": -5.211,
+      "latest_date": "2026-12-15",
+      "value": 5010.04,
+      "change": -121.2,
+      "change_pct": -2.362,
+      "period_change_pct": -1.7736,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 6869.83,
-          "open": 7127.77,
-          "high": 7216.62,
-          "low": 6788.78,
-          "volume": 402682
-        },
-        {
-          "date": "2026-08-19",
-          "close": 6471.17,
-          "open": 6528.77,
-          "high": 6614.39,
-          "low": 6400.81,
-          "volume": 305840
-        },
         {
           "date": "2026-08-20",
           "close": 6852.58,
@@ -654,12 +638,28 @@
           "high": 5192.66,
           "low": 5064.08,
           "volume": 213598
+        },
+        {
+          "date": "2026-12-14",
+          "close": 5131.24,
+          "open": 5163.16,
+          "high": 5192.72,
+          "low": 5115.62,
+          "volume": 185555
+        },
+        {
+          "date": "2026-12-15",
+          "close": 5010.04,
+          "open": 5105.12,
+          "high": 5105.4,
+          "low": 4899.99,
+          "volume": 232421
         }
       ],
       "source_name": "Naver Stock index chart API",
       "source_url": "https://m.stock.naver.com/domestic/index/KOSPI",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -668,28 +668,12 @@
       "name": "삼성전자",
       "ticker": "005930",
       "currency": "KRW",
-      "latest_date": "2026-12-11",
-      "value": 179500.0,
-      "change": -7200.0,
-      "change_pct": -3.8565,
-      "period_change_pct": -13.0751,
+      "latest_date": "2026-12-15",
+      "value": 172000.0,
+      "change": -3200.0,
+      "change_pct": -1.8265,
+      "period_change_pct": -11.7949,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 268500.0,
-          "open": 283000.0,
-          "high": 288000.0,
-          "low": 265000.0,
-          "volume": 24464621
-        },
-        {
-          "date": "2026-08-19",
-          "close": 247500.0,
-          "open": 251500.0,
-          "high": 254500.0,
-          "low": 246500.0,
-          "volume": 22788552
-        },
         {
           "date": "2026-08-20",
           "close": 271000.0,
@@ -1312,13 +1296,29 @@
           "open": 178300.0,
           "high": 179900.0,
           "low": 175900.0,
-          "volume": 15503991
+          "volume": 15840719
+        },
+        {
+          "date": "2026-12-14",
+          "close": 175200.0,
+          "open": 179700.0,
+          "high": 180300.0,
+          "low": 174800.0,
+          "volume": 15354220
+        },
+        {
+          "date": "2026-12-15",
+          "close": 172000.0,
+          "open": 174500.0,
+          "high": 176400.0,
+          "low": 169400.0,
+          "volume": 20761068
         }
       ],
       "source_name": "Naver Stock domestic chart API",
       "source_url": "https://m.stock.naver.com/domestic/stock/005930",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -1327,28 +1327,12 @@
       "name": "SK하이닉스",
       "ticker": "000660",
       "currency": "KRW",
-      "latest_date": "2026-12-11",
-      "value": 1194000.0,
-      "change": -59000.0,
-      "change_pct": -4.7087,
-      "period_change_pct": -3.7873,
+      "latest_date": "2026-12-15",
+      "value": 1150000.0,
+      "change": -37000.0,
+      "change_pct": -3.1171,
+      "period_change_pct": 2.8623,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 1662000.0,
-          "open": 1736000.0,
-          "high": 1792000.0,
-          "low": 1640000.0,
-          "volume": 5139000
-        },
-        {
-          "date": "2026-08-19",
-          "close": 1500000.0,
-          "open": 1545000.0,
-          "high": 1559000.0,
-          "low": 1486000.0,
-          "volume": 4223067
-        },
         {
           "date": "2026-08-20",
           "close": 1691000.0,
@@ -1971,13 +1955,29 @@
           "open": 1189000.0,
           "high": 1198000.0,
           "low": 1163000.0,
-          "volume": 2985319
+          "volume": 3025740
+        },
+        {
+          "date": "2026-12-14",
+          "close": 1187000.0,
+          "open": 1202000.0,
+          "high": 1223000.0,
+          "low": 1184000.0,
+          "volume": 2566726
+        },
+        {
+          "date": "2026-12-15",
+          "close": 1150000.0,
+          "open": 1181000.0,
+          "high": 1187000.0,
+          "low": 1115000.0,
+          "volume": 3323102
         }
       ],
       "source_name": "Naver Stock domestic chart API",
       "source_url": "https://m.stock.naver.com/domestic/stock/000660",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -1986,28 +1986,12 @@
       "name": "삼성전기",
       "ticker": "009150",
       "currency": "KRW",
-      "latest_date": "2026-12-11",
-      "value": 915000.0,
-      "change": -50000.0,
-      "change_pct": -5.1813,
-      "period_change_pct": 4.811,
+      "latest_date": "2026-12-15",
+      "value": 907000.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "period_change_pct": 16.4313,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 1440000.0,
-          "open": 1574000.0,
-          "high": 1595000.0,
-          "low": 1422000.0,
-          "volume": 1080935
-        },
-        {
-          "date": "2026-08-19",
-          "close": 1387000.0,
-          "open": 1357000.0,
-          "high": 1431000.0,
-          "low": 1350000.0,
-          "volume": 739938
-        },
         {
           "date": "2026-08-20",
           "close": 1396000.0,
@@ -2630,13 +2614,29 @@
           "open": 910000.0,
           "high": 917000.0,
           "low": 891000.0,
-          "volume": 548169
+          "volume": 548283
+        },
+        {
+          "date": "2026-12-14",
+          "close": 907000.0,
+          "open": 916000.0,
+          "high": 924000.0,
+          "low": 904000.0,
+          "volume": 282448
+        },
+        {
+          "date": "2026-12-15",
+          "close": 907000.0,
+          "open": 907000.0,
+          "high": 925000.0,
+          "low": 873000.0,
+          "volume": 512588
         }
       ],
       "source_name": "Naver Stock domestic chart API",
       "source_url": "https://m.stock.naver.com/domestic/stock/009150",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -2645,28 +2645,12 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 127.53,
-      "change": 1.96,
-      "change_pct": 1.5609,
-      "period_change_pct": -26.593,
+      "latest_date": "2026-12-15",
+      "value": 120.77,
+      "change": -2.85,
+      "change_pct": -2.3055,
+      "period_change_pct": -25.8397,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 216.85000610351562,
-          "open": 218.36000061035156,
-          "high": 219.86000061035156,
-          "low": 215.66000366210938,
-          "volume": 92457000
-        },
-        {
-          "date": "2026-08-21",
-          "close": 214.72000122070312,
-          "open": 218.4199981689453,
-          "high": 218.74000549316406,
-          "low": 214.5,
-          "volume": 98869300
-        },
         {
           "date": "2026-08-24",
           "close": 208.47999572753906,
@@ -3289,13 +3273,29 @@
           "open": 125.3499984741211,
           "high": 128.9199981689453,
           "low": 123.87999725341797,
-          "volume": 272607300
+          "volume": 273610100
+        },
+        {
+          "date": "2026-12-14",
+          "close": 123.62000274658203,
+          "open": 127.30999755859375,
+          "high": 129.6699981689453,
+          "low": 123.54000091552734,
+          "volume": 211739500
+        },
+        {
+          "date": "2026-12-15",
+          "close": 120.7699966430664,
+          "open": 123.1500015258789,
+          "high": 123.56500244140625,
+          "low": 119.77999877929688,
+          "volume": 87713067
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/NVDA",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -3304,28 +3304,12 @@
       "name": "AMD",
       "ticker": "AMD",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 420.28,
-      "change": 12.83,
-      "change_pct": 3.1488,
-      "period_change_pct": -23.9863,
+      "latest_date": "2026-12-15",
+      "value": 408.6825,
+      "change": 0.1825,
+      "change_pct": 0.0447,
+      "period_change_pct": -23.4763,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 469.4599914550781,
-          "open": 465.6700134277344,
-          "high": 475.5299987792969,
-          "low": 460.2699890136719,
-          "volume": 15178900
-        },
-        {
-          "date": "2026-08-21",
-          "close": 473.25,
-          "open": 476.5,
-          "high": 477.3599853515625,
-          "low": 462.1099853515625,
-          "volume": 14343900
-        },
         {
           "date": "2026-08-24",
           "close": 456.75,
@@ -3948,13 +3932,29 @@
           "open": 408.45001220703125,
           "high": 424.3999938964844,
           "low": 402.69000244140625,
-          "volume": 24085700
+          "volume": 24149600
+        },
+        {
+          "date": "2026-12-14",
+          "close": 408.5,
+          "open": 417.7200012207031,
+          "high": 438.9800109863281,
+          "low": 407.7799987792969,
+          "volume": 22492400
+        },
+        {
+          "date": "2026-12-15",
+          "close": 408.6824951171875,
+          "open": 410.95001220703125,
+          "high": 420.4700012207031,
+          "low": 403.6878967285156,
+          "volume": 6303770
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/AMD",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -3963,28 +3963,12 @@
       "name": "Broadcom",
       "ticker": "AVGO",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 350.8,
-      "change": 28.14,
-      "change_pct": 8.7212,
-      "period_change_pct": 1.6164,
+      "latest_date": "2026-12-15",
+      "value": 353.03,
+      "change": 4.91,
+      "change_pct": 1.4104,
+      "period_change_pct": 1.7348,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 364.0299987792969,
-          "open": 364.3900146484375,
-          "high": 367.1199951171875,
-          "low": 362.25,
-          "volume": 19729800
-        },
-        {
-          "date": "2026-08-21",
-          "close": 368.45001220703125,
-          "open": 370.69000244140625,
-          "high": 375.1300048828125,
-          "low": 365.04998779296875,
-          "volume": 19037100
-        },
         {
           "date": "2026-08-24",
           "close": 358.760009765625,
@@ -4607,13 +4591,29 @@
           "open": 330.0199890136719,
           "high": 353.2200012207031,
           "low": 329.5,
-          "volume": 59564400
+          "volume": 59654300
+        },
+        {
+          "date": "2026-12-14",
+          "close": 348.1199951171875,
+          "open": 353.0199890136719,
+          "high": 366.1700134277344,
+          "low": 348.07000732421875,
+          "volume": 36407100
+        },
+        {
+          "date": "2026-12-15",
+          "close": 353.0299987792969,
+          "open": 351.9700012207031,
+          "high": 359.2200012207031,
+          "low": 350.0450134277344,
+          "volume": 6015904
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/AVGO",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -4622,28 +4622,12 @@
       "name": "Marvell",
       "ticker": "MRVL",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 148.86,
-      "change": 3.69,
-      "change_pct": 2.5418,
-      "period_change_pct": -11.8128,
+      "latest_date": "2026-12-15",
+      "value": 151.825,
+      "change": 4.315,
+      "change_pct": 2.9252,
+      "period_change_pct": -3.1481,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 251.00999450683594,
-          "open": 237.57000732421875,
-          "high": 251.72999572753906,
-          "low": 234.52999877929688,
-          "volume": 29226500
-        },
-        {
-          "date": "2026-08-21",
-          "close": 237.0399932861328,
-          "open": 252.38999938964844,
-          "high": 252.52000427246094,
-          "low": 233.27999877929688,
-          "volume": 25526600
-        },
         {
           "date": "2026-08-24",
           "close": 229.2899932861328,
@@ -5266,13 +5250,29 @@
           "open": 144.72999572753906,
           "high": 150.97999572753906,
           "low": 142.33999633789062,
-          "volume": 18788200
+          "volume": 18817700
+        },
+        {
+          "date": "2026-12-14",
+          "close": 147.50999450683594,
+          "open": 151.67999267578125,
+          "high": 160.0,
+          "low": 147.36000061035156,
+          "volume": 21431000
+        },
+        {
+          "date": "2026-12-15",
+          "close": 151.8249969482422,
+          "open": 150.44000244140625,
+          "high": 154.77499389648438,
+          "low": 150.1199951171875,
+          "volume": 4921889
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/MRVL",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -5281,28 +5281,12 @@
       "name": "Qualcomm",
       "ticker": "QCOM",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 155.65,
-      "change": 3.69,
-      "change_pct": 2.4283,
-      "period_change_pct": -11.848,
+      "latest_date": "2026-12-15",
+      "value": 147.815,
+      "change": -0.535,
+      "change_pct": -0.3606,
+      "period_change_pct": -14.2952,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 160.74000549316406,
-          "open": 163.14999389648438,
-          "high": 165.11000061035156,
-          "low": 159.41000366210938,
-          "volume": 8509900
-        },
-        {
-          "date": "2026-08-21",
-          "close": 160.75,
-          "open": 162.9199981689453,
-          "high": 163.3300018310547,
-          "low": 159.1699981689453,
-          "volume": 8517400
-        },
         {
           "date": "2026-08-24",
           "close": 158.52999877929688,
@@ -5926,12 +5910,28 @@
           "high": 157.33999633789062,
           "low": 151.6199951171875,
           "volume": 7744100
+        },
+        {
+          "date": "2026-12-14",
+          "close": 148.35000610351562,
+          "open": 155.07000732421875,
+          "high": 155.7100067138672,
+          "low": 148.27999877929688,
+          "volume": 8965100
+        },
+        {
+          "date": "2026-12-15",
+          "close": 147.81500244140625,
+          "open": 149.88999938964844,
+          "high": 151.91000366210938,
+          "low": 147.49000549316406,
+          "volume": 1098019
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/QCOM",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -5940,28 +5940,12 @@
       "name": "Arm",
       "ticker": "ARM",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 156.95,
-      "change": 4.83,
-      "change_pct": 3.1751,
-      "period_change_pct": -22.8216,
+      "latest_date": "2026-12-15",
+      "value": 159.83,
+      "change": 7.93,
+      "change_pct": 5.2205,
+      "period_change_pct": -16.1129,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 250.72000122070312,
-          "open": 246.39999389648438,
-          "high": 251.22999572753906,
-          "low": 242.27999877929688,
-          "volume": 2812400
-        },
-        {
-          "date": "2026-08-21",
-          "close": 243.32000732421875,
-          "open": 253.4600067138672,
-          "high": 255.92999267578125,
-          "low": 242.5,
-          "volume": 3687200
-        },
         {
           "date": "2026-08-24",
           "close": 238.77999877929688,
@@ -6584,13 +6568,29 @@
           "open": 152.82000732421875,
           "high": 158.57000732421875,
           "low": 148.69000244140625,
-          "volume": 3820500
+          "volume": 3831800
+        },
+        {
+          "date": "2026-12-14",
+          "close": 151.89999389648438,
+          "open": 156.11000061035156,
+          "high": 162.28500366210938,
+          "low": 151.5800018310547,
+          "volume": 4079700
+        },
+        {
+          "date": "2026-12-15",
+          "close": 159.8300018310547,
+          "open": 154.2100067138672,
+          "high": 162.82749938964844,
+          "low": 154.16000366210938,
+          "volume": 1394951
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/ARM",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -6599,28 +6599,12 @@
       "name": "TSMC",
       "ticker": "2330.TW",
       "currency": "TWD",
-      "latest_date": "2026-12-11",
-      "value": 2010.0,
-      "change": -100.0,
-      "change_pct": -4.7393,
-      "period_change_pct": -14.1026,
+      "latest_date": "2026-12-15",
+      "value": 2000.0,
+      "change": -50.0,
+      "change_pct": -2.439,
+      "period_change_pct": -9.7065,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 2380.0,
-          "open": 2415.0,
-          "high": 2415.0,
-          "low": 2375.0,
-          "volume": 17294892
-        },
-        {
-          "date": "2026-08-19",
-          "close": 2350.0,
-          "open": 2340.0,
-          "high": 2355.0,
-          "low": 2335.0,
-          "volume": 20098985
-        },
         {
           "date": "2026-08-20",
           "close": 2375.0,
@@ -7244,12 +7228,28 @@
           "high": 2035.0,
           "low": 2000.0,
           "volume": 32852446
+        },
+        {
+          "date": "2026-12-14",
+          "close": 2050.0,
+          "open": 2045.0,
+          "high": 2080.0,
+          "low": 2030.0,
+          "volume": 26770209
+        },
+        {
+          "date": "2026-12-15",
+          "close": 2000.0,
+          "open": 2000.0,
+          "high": 2015.0,
+          "low": 1995.0,
+          "volume": 35017869
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/2330.TW",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -7258,28 +7258,12 @@
       "name": "TSMC ADR",
       "ticker": "TSM",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 330.97,
-      "change": 6.71,
-      "change_pct": 2.0693,
-      "period_change_pct": -19.9298,
+      "latest_date": "2026-12-15",
+      "value": 319.13,
+      "change": -4.07,
+      "change_pct": -1.2593,
+      "period_change_pct": -19.9634,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 416.0,
-          "open": 408.6000061035156,
-          "high": 417.9599914550781,
-          "low": 407.7200012207031,
-          "volume": 10447900
-        },
-        {
-          "date": "2026-08-21",
-          "close": 418.95001220703125,
-          "open": 423.0199890136719,
-          "high": 425.67999267578125,
-          "low": 416.70001220703125,
-          "volume": 8947200
-        },
         {
           "date": "2026-08-24",
           "close": 410.1199951171875,
@@ -7902,13 +7886,29 @@
           "open": 323.2099914550781,
           "high": 332.07000732421875,
           "low": 321.80999755859375,
-          "volume": 13396500
+          "volume": 13418700
+        },
+        {
+          "date": "2026-12-14",
+          "close": 323.20001220703125,
+          "open": 330.0400085449219,
+          "high": 335.4599914550781,
+          "low": 322.9599914550781,
+          "volume": 10648100
+        },
+        {
+          "date": "2026-12-15",
+          "close": 319.1300048828125,
+          "open": 321.3900146484375,
+          "high": 325.760009765625,
+          "low": 318.67999267578125,
+          "volume": 3279996
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/TSM",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -7917,28 +7917,12 @@
       "name": "Intel",
       "ticker": "INTC",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 54.65,
-      "change": 1.37,
-      "change_pct": 2.5713,
-      "period_change_pct": -12.56,
+      "latest_date": "2026-12-15",
+      "value": 51.85,
+      "change": -0.01,
+      "change_pct": -0.0193,
+      "period_change_pct": -13.0909,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 92.12999725341797,
-          "open": 91.87000274658203,
-          "high": 92.68000030517578,
-          "low": 89.8499984741211,
-          "volume": 85654700
-        },
-        {
-          "date": "2026-08-21",
-          "close": 90.06999969482422,
-          "open": 92.70999908447266,
-          "high": 92.7699966430664,
-          "low": 89.75,
-          "volume": 91670100
-        },
         {
           "date": "2026-08-24",
           "close": 87.26000213623047,
@@ -8561,13 +8545,29 @@
           "open": 53.68000030517578,
           "high": 55.220001220703125,
           "low": 52.900001525878906,
-          "volume": 80176400
+          "volume": 80277700
+        },
+        {
+          "date": "2026-12-14",
+          "close": 51.86000061035156,
+          "open": 54.2400016784668,
+          "high": 55.29999923706055,
+          "low": 51.779998779296875,
+          "volume": 88169500
+        },
+        {
+          "date": "2026-12-15",
+          "close": 51.849998474121094,
+          "open": 52.2400016784668,
+          "high": 53.5,
+          "low": 51.59049987792969,
+          "volume": 20635999
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/INTC",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -8576,28 +8576,12 @@
       "name": "Micron",
       "ticker": "MU",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 756.75,
-      "change": 46.98,
-      "change_pct": 6.619,
-      "period_change_pct": -6.7238,
+      "latest_date": "2026-12-15",
+      "value": 759.265,
+      "change": 19.615,
+      "change_pct": 2.6519,
+      "period_change_pct": -2.447,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 974.3300170898438,
-          "open": 935.010009765625,
-          "high": 977.280029296875,
-          "low": 929.0700073242188,
-          "volume": 25212200
-        },
-        {
-          "date": "2026-08-21",
-          "close": 966.780029296875,
-          "open": 989.6799926757812,
-          "high": 989.9600219726562,
-          "low": 958.260009765625,
-          "volume": 21823400
-        },
         {
           "date": "2026-08-24",
           "close": 910.4299926757812,
@@ -9220,13 +9204,29 @@
           "open": 727.780029296875,
           "high": 764.4199829101562,
           "low": 719.5599975585938,
-          "volume": 43327400
+          "volume": 43519000
+        },
+        {
+          "date": "2026-12-14",
+          "close": 739.6500244140625,
+          "open": 765.260009765625,
+          "high": 806.3400268554688,
+          "low": 738.27001953125,
+          "volume": 41796200
+        },
+        {
+          "date": "2026-12-15",
+          "close": 759.2650146484375,
+          "open": 757.5499877929688,
+          "high": 775.4000244140625,
+          "low": 754.0,
+          "volume": 12636622
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/MU",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -9235,20 +9235,12 @@
       "name": "Ibiden",
       "ticker": "4062.T",
       "currency": "JPY",
-      "latest_date": "2026-12-11",
-      "value": 5379.0,
-      "change": -495.0,
-      "change_pct": -8.427,
-      "period_change_pct": -22.2688,
+      "latest_date": "2026-12-14",
+      "value": 5675.0,
+      "change": 296.0,
+      "change_pct": 5.5029,
+      "period_change_pct": -10.5454,
       "series": [
-        {
-          "date": "2026-08-14",
-          "close": 10392.5,
-          "open": 11250.0,
-          "high": 11250.0,
-          "low": 10215.0,
-          "volume": 18188600
-        },
         {
           "date": "2026-08-17",
           "close": 10790.0,
@@ -9880,12 +9872,20 @@
           "high": 5555.0,
           "low": 5302.0,
           "volume": 28924100
+        },
+        {
+          "date": "2026-12-14",
+          "close": 5675.0,
+          "open": 5479.0,
+          "high": 5714.0,
+          "low": 5378.0,
+          "volume": 24586500
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/4062.T",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -9894,28 +9894,12 @@
       "name": "Unimicron",
       "ticker": "3037.TW",
       "currency": "TWD",
-      "latest_date": "2026-12-11",
-      "value": 604.0,
-      "change": -67.0,
-      "change_pct": -9.9851,
-      "period_change_pct": -23.7374,
+      "latest_date": "2026-12-15",
+      "value": 564.0,
+      "change": -41.0,
+      "change_pct": -6.7769,
+      "period_change_pct": -20.2263,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 1145.0,
-          "open": 1130.0,
-          "high": 1200.0,
-          "low": 1115.0,
-          "volume": 36601847
-        },
-        {
-          "date": "2026-08-19",
-          "close": 1130.0,
-          "open": 1110.0,
-          "high": 1165.0,
-          "low": 1085.0,
-          "volume": 23425543
-        },
         {
           "date": "2026-08-20",
           "close": 1140.0,
@@ -10539,12 +10523,28 @@
           "high": 624.0,
           "low": 604.0,
           "volume": 10714398
+        },
+        {
+          "date": "2026-12-14",
+          "close": 605.0,
+          "open": 611.0,
+          "high": 633.0,
+          "low": 598.0,
+          "volume": 27456042
+        },
+        {
+          "date": "2026-12-15",
+          "close": 564.0,
+          "open": 599.0,
+          "high": 605.0,
+          "low": 545.0,
+          "volume": 27128351
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/3037.TW",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -10553,20 +10553,12 @@
       "name": "Shin-Etsu Chemical",
       "ticker": "4063.T",
       "currency": "JPY",
-      "latest_date": "2026-12-11",
-      "value": 5466.0,
-      "change": -254.0,
-      "change_pct": -4.4406,
-      "period_change_pct": -4.2564,
+      "latest_date": "2026-12-14",
+      "value": 5456.0,
+      "change": -10.0,
+      "change_pct": -0.1829,
+      "period_change_pct": -5.7848,
       "series": [
-        {
-          "date": "2026-08-14",
-          "close": 6372.0,
-          "open": 6478.0,
-          "high": 6508.0,
-          "low": 6361.0,
-          "volume": 6102200
-        },
         {
           "date": "2026-08-17",
           "close": 6385.0,
@@ -11198,12 +11190,20 @@
           "high": 5577.0,
           "low": 5446.0,
           "volume": 7584400
+        },
+        {
+          "date": "2026-12-14",
+          "close": 5456.0,
+          "open": 5512.0,
+          "high": 5520.0,
+          "low": 5452.0,
+          "volume": 4744000
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/4063.T",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -11212,28 +11212,12 @@
       "name": "SOX 지수",
       "ticker": "^SOX",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 9167.8398,
-      "change": 372.8896,
-      "change_pct": 4.2398,
-      "period_change_pct": -13.2171,
+      "latest_date": "2026-12-15",
+      "value": 8933.4756,
+      "change": 47.3955,
+      "change_pct": 0.5334,
+      "period_change_pct": -11.9535,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 11800.01953125,
-          "open": 11762.1103515625,
-          "high": 11863.7197265625,
-          "low": 11649.4697265625,
-          "volume": 0
-        },
-        {
-          "date": "2026-08-21",
-          "close": 11740.3701171875,
-          "open": 11901.7900390625,
-          "high": 11943.9599609375,
-          "low": 11631.7197265625,
-          "volume": 0
-        },
         {
           "date": "2026-08-24",
           "close": 11423.169921875,
@@ -11857,12 +11841,28 @@
           "high": 9218.099609375,
           "low": 8822.3701171875,
           "volume": 0
+        },
+        {
+          "date": "2026-12-14",
+          "close": 8886.080078125,
+          "open": 9160.5595703125,
+          "high": 9385.2802734375,
+          "low": 8883.33984375,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 8933.4755859375,
+          "open": 8998.4833984375,
+          "high": 9122.5078125,
+          "low": 8886.2705078125,
+          "volume": 0
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/%5ESOX",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -11871,20 +11871,12 @@
       "name": "USD/KRW",
       "ticker": "KRW=X",
       "currency": "KRW",
-      "latest_date": "2026-12-12",
-      "value": 1323.7,
-      "change": -2.2101,
-      "change_pct": -0.1667,
-      "period_change_pct": -0.7558,
+      "latest_date": "2026-12-15",
+      "value": 1340.45,
+      "change": 17.13,
+      "change_pct": 1.2945,
+      "period_change_pct": 0.54,
       "series": [
-        {
-          "date": "2026-08-24",
-          "close": 1380.760009765625,
-          "open": 1379.1099853515625,
-          "high": 1386.6800537109375,
-          "low": 1378.9000244140625,
-          "volume": 0
-        },
         {
           "date": "2026-08-25",
           "close": 1381.489990234375,
@@ -12510,18 +12502,26 @@
           "volume": 0
         },
         {
-          "date": "2026-12-12",
-          "close": 1323.699951171875,
-          "open": 1323.699951171875,
-          "high": 1323.699951171875,
-          "low": 1323.699951171875,
+          "date": "2026-12-14",
+          "close": 1323.3199462890625,
+          "open": 1323.3199462890625,
+          "high": 1327.72998046875,
+          "low": 1317.8800048828125,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 1340.449951171875,
+          "open": 1324.1300048828125,
+          "high": 1344.97998046875,
+          "low": 1322.8800048828125,
           "volume": 0
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/KRW=X",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
@@ -12530,28 +12530,12 @@
       "name": "미국 10년물",
       "ticker": "^TNX",
       "currency": "USD",
-      "latest_date": "2026-12-11",
-      "value": 4.883,
-      "change": -0.046,
-      "change_pct": -0.9333,
-      "period_change_pct": -2.3009,
+      "latest_date": "2026-12-15",
+      "value": 4.855,
+      "change": -0.004,
+      "change_pct": -0.0823,
+      "period_change_pct": -5.8013,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 4.696000099182129,
-          "open": 4.705999851226807,
-          "high": 4.714000225067139,
-          "low": 4.673999786376953,
-          "volume": 0
-        },
-        {
-          "date": "2026-08-21",
-          "close": 4.73799991607666,
-          "open": 4.691999912261963,
-          "high": 4.74399995803833,
-          "low": 4.691999912261963,
-          "volume": 0
-        },
         {
           "date": "2026-08-24",
           "close": 4.703999996185303,
@@ -13175,12 +13159,28 @@
           "high": 4.908999919891357,
           "low": 4.853000164031982,
           "volume": 0
+        },
+        {
+          "date": "2026-12-14",
+          "close": 4.859000205993652,
+          "open": 4.88100004196167,
+          "high": 4.9029998779296875,
+          "low": 4.8429999351501465,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 4.855000019073486,
+          "open": 4.86899995803833,
+          "high": 4.879000186920166,
+          "low": 4.8470001220703125,
+          "volume": 0
         }
       ],
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX",
       "source_type": "real_market_provider",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "refresh_status": "ok",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     }
@@ -13219,7 +13219,7 @@
         }
       },
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음.",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00"
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00"
     },
     {
       "company": "AMD",
@@ -13254,7 +13254,7 @@
         }
       },
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음.",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00"
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00"
     },
     {
       "company": "Broadcom",
@@ -13289,7 +13289,7 @@
         }
       },
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음.",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00"
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00"
     },
     {
       "company": "Micron",
@@ -13324,7 +13324,7 @@
         }
       },
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음.",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00"
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00"
     },
     {
       "company": "Qualcomm",
@@ -13351,7 +13351,7 @@
         }
       },
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음.",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00"
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00"
     },
     {
       "company": "Marvell",
@@ -13386,7 +13386,7 @@
         }
       },
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음.",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00"
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00"
     },
     {
       "company": "Intel",
@@ -13421,7 +13421,7 @@
         }
       },
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음.",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00"
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00"
     }
   ],
   "value_chain": {
@@ -13430,16 +13430,16 @@
         "theme": "fabless",
         "label": "팹리스/설계",
         "description": "GPU, AI accelerator, ASIC, 네트워크 칩 설계",
-        "basket_return_1m": -15.9076,
+        "basket_return_1m": -13.5229,
         "representatives": [
           {
             "id": "NVDA",
             "company": "NVIDIA",
             "ticker": "NVDA",
-            "value": 127.53,
-            "return_1d": 1.5609,
-            "return_1m": -26.593,
-            "latest_date": "2026-12-11",
+            "value": 120.77,
+            "return_1d": -2.3055,
+            "return_1m": -25.8397,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/NVDA",
             "source_type": "real_market_provider",
@@ -13449,10 +13449,10 @@
             "id": "AMD",
             "company": "AMD",
             "ticker": "AMD",
-            "value": 420.28,
-            "return_1d": 3.1488,
-            "return_1m": -23.9863,
-            "latest_date": "2026-12-11",
+            "value": 408.6825,
+            "return_1d": 0.0447,
+            "return_1m": -23.4763,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/AMD",
             "source_type": "real_market_provider",
@@ -13462,10 +13462,10 @@
             "id": "AVGO",
             "company": "Broadcom",
             "ticker": "AVGO",
-            "value": 350.8,
-            "return_1d": 8.7212,
-            "return_1m": 1.6164,
-            "latest_date": "2026-12-11",
+            "value": 353.03,
+            "return_1d": 1.4104,
+            "return_1m": 1.7348,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/AVGO",
             "source_type": "real_market_provider",
@@ -13475,10 +13475,10 @@
             "id": "MRVL",
             "company": "Marvell",
             "ticker": "MRVL",
-            "value": 148.86,
-            "return_1d": 2.5418,
-            "return_1m": -11.8128,
-            "latest_date": "2026-12-11",
+            "value": 151.825,
+            "return_1d": 2.9252,
+            "return_1m": -3.1481,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/MRVL",
             "source_type": "real_market_provider",
@@ -13488,10 +13488,10 @@
             "id": "QCOM",
             "company": "Qualcomm",
             "ticker": "QCOM",
-            "value": 155.65,
-            "return_1d": 2.4283,
-            "return_1m": -11.848,
-            "latest_date": "2026-12-11",
+            "value": 147.815,
+            "return_1d": -0.3606,
+            "return_1m": -14.2952,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/QCOM",
             "source_type": "real_market_provider",
@@ -13501,10 +13501,10 @@
             "id": "ARM",
             "company": "Arm",
             "ticker": "ARM",
-            "value": 156.95,
-            "return_1d": 3.1751,
-            "return_1m": -22.8216,
-            "latest_date": "2026-12-11",
+            "value": 159.83,
+            "return_1d": 5.2205,
+            "return_1m": -16.1129,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/ARM",
             "source_type": "real_market_provider",
@@ -13513,23 +13513,23 @@
         ],
         "source_type": "no_key_auto_provider",
         "refresh_status": "ok",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "quality_note": "Naver/Yahoo no-key provider 가격 series에서 대표 ticker 바스켓 수익률을 계산. 점유율/유료 가격은 만들지 않음."
       },
       {
         "theme": "foundry",
         "label": "파운드리/생산",
         "description": "첨단 공정 제조와 패키징 capacity",
-        "basket_return_1m": -14.9169,
+        "basket_return_1m": -13.6389,
         "representatives": [
           {
             "id": "2330.TW",
             "company": "TSMC",
             "ticker": "2330.TW",
-            "value": 2010.0,
-            "return_1d": -4.7393,
-            "return_1m": -14.1026,
-            "latest_date": "2026-12-11",
+            "value": 2000.0,
+            "return_1d": -2.439,
+            "return_1m": -9.7065,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/2330.TW",
             "source_type": "real_market_provider",
@@ -13539,10 +13539,10 @@
             "id": "TSM",
             "company": "TSMC ADR",
             "ticker": "TSM",
-            "value": 330.97,
-            "return_1d": 2.0693,
-            "return_1m": -19.9298,
-            "latest_date": "2026-12-11",
+            "value": 319.13,
+            "return_1d": -1.2593,
+            "return_1m": -19.9634,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/TSM",
             "source_type": "real_market_provider",
@@ -13552,10 +13552,10 @@
             "id": "005930",
             "company": "삼성전자",
             "ticker": "005930",
-            "value": 179500.0,
-            "return_1d": -3.8565,
-            "return_1m": -13.0751,
-            "latest_date": "2026-12-11",
+            "value": 172000.0,
+            "return_1d": -1.8265,
+            "return_1m": -11.7949,
+            "latest_date": "2026-12-15",
             "source_name": "Naver Stock domestic chart API",
             "source_url": "https://m.stock.naver.com/domestic/stock/005930",
             "source_type": "real_market_provider",
@@ -13565,10 +13565,10 @@
             "id": "INTC",
             "company": "Intel",
             "ticker": "INTC",
-            "value": 54.65,
-            "return_1d": 2.5713,
-            "return_1m": -12.56,
-            "latest_date": "2026-12-11",
+            "value": 51.85,
+            "return_1d": -0.0193,
+            "return_1m": -13.0909,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/INTC",
             "source_type": "real_market_provider",
@@ -13577,23 +13577,23 @@
         ],
         "source_type": "no_key_auto_provider",
         "refresh_status": "ok",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "quality_note": "Naver/Yahoo no-key provider 가격 series에서 대표 ticker 바스켓 수익률을 계산. 점유율/유료 가격은 만들지 않음."
       },
       {
         "theme": "memory",
         "label": "메모리/HBM/DRAM/NAND",
         "description": "HBM, DRAM, NAND, enterprise SSD",
-        "basket_return_1m": -7.8621,
+        "basket_return_1m": -3.7932,
         "representatives": [
           {
             "id": "000660",
             "company": "SK하이닉스",
             "ticker": "000660",
-            "value": 1194000.0,
-            "return_1d": -4.7087,
-            "return_1m": -3.7873,
-            "latest_date": "2026-12-11",
+            "value": 1150000.0,
+            "return_1d": -3.1171,
+            "return_1m": 2.8623,
+            "latest_date": "2026-12-15",
             "source_name": "Naver Stock domestic chart API",
             "source_url": "https://m.stock.naver.com/domestic/stock/000660",
             "source_type": "real_market_provider",
@@ -13603,10 +13603,10 @@
             "id": "005930",
             "company": "삼성전자",
             "ticker": "005930",
-            "value": 179500.0,
-            "return_1d": -3.8565,
-            "return_1m": -13.0751,
-            "latest_date": "2026-12-11",
+            "value": 172000.0,
+            "return_1d": -1.8265,
+            "return_1m": -11.7949,
+            "latest_date": "2026-12-15",
             "source_name": "Naver Stock domestic chart API",
             "source_url": "https://m.stock.naver.com/domestic/stock/005930",
             "source_type": "real_market_provider",
@@ -13616,10 +13616,10 @@
             "id": "MU",
             "company": "Micron",
             "ticker": "MU",
-            "value": 756.75,
-            "return_1d": 6.619,
-            "return_1m": -6.7238,
-            "latest_date": "2026-12-11",
+            "value": 759.265,
+            "return_1d": 2.6519,
+            "return_1m": -2.447,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/MU",
             "source_type": "real_market_provider",
@@ -13628,23 +13628,23 @@
         ],
         "source_type": "no_key_auto_provider",
         "refresh_status": "ok",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "quality_note": "Naver/Yahoo no-key provider 가격 series에서 대표 ticker 바스켓 수익률을 계산. 점유율/유료 가격은 만들지 않음."
       },
       {
         "theme": "substrate_materials",
         "label": "기판/소재·부품",
         "description": "FC-BGA, ABF substrate, MLCC, 패키징/공정 소재·부품",
-        "basket_return_1m": -11.3629,
+        "basket_return_1m": -5.0313,
         "representatives": [
           {
             "id": "009150",
             "company": "삼성전기",
             "ticker": "009150",
-            "value": 915000.0,
-            "return_1d": -5.1813,
-            "return_1m": 4.811,
-            "latest_date": "2026-12-11",
+            "value": 907000.0,
+            "return_1d": 0.0,
+            "return_1m": 16.4313,
+            "latest_date": "2026-12-15",
             "source_name": "Naver Stock domestic chart API",
             "source_url": "https://m.stock.naver.com/domestic/stock/009150",
             "source_type": "real_market_provider",
@@ -13654,10 +13654,10 @@
             "id": "4062.T",
             "company": "Ibiden",
             "ticker": "4062.T",
-            "value": 5379.0,
-            "return_1d": -8.427,
-            "return_1m": -22.2688,
-            "latest_date": "2026-12-11",
+            "value": 5675.0,
+            "return_1d": 5.5029,
+            "return_1m": -10.5454,
+            "latest_date": "2026-12-14",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/4062.T",
             "source_type": "real_market_provider",
@@ -13667,10 +13667,10 @@
             "id": "3037.TW",
             "company": "Unimicron",
             "ticker": "3037.TW",
-            "value": 604.0,
-            "return_1d": -9.9851,
-            "return_1m": -23.7374,
-            "latest_date": "2026-12-11",
+            "value": 564.0,
+            "return_1d": -6.7769,
+            "return_1m": -20.2263,
+            "latest_date": "2026-12-15",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/3037.TW",
             "source_type": "real_market_provider",
@@ -13680,10 +13680,10 @@
             "id": "4063.T",
             "company": "Shin-Etsu Chemical",
             "ticker": "4063.T",
-            "value": 5466.0,
-            "return_1d": -4.4406,
-            "return_1m": -4.2564,
-            "latest_date": "2026-12-11",
+            "value": 5456.0,
+            "return_1d": -0.1829,
+            "return_1m": -5.7848,
+            "latest_date": "2026-12-14",
             "source_name": "Yahoo Finance chart API",
             "source_url": "https://finance.yahoo.com/quote/4063.T",
             "source_type": "real_market_provider",
@@ -13692,7 +13692,7 @@
         ],
         "source_type": "no_key_auto_provider",
         "refresh_status": "ok",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "quality_note": "Naver/Yahoo no-key provider 가격 series에서 대표 ticker 바스켓 수익률을 계산. 점유율/유료 가격은 만들지 않음."
       }
     ],
@@ -13706,7 +13706,7 @@
         "source_type": "official_no_key_html_or_manual_real",
         "source_url": "https://www.bok.or.kr/portal/main/main.do",
         "refresh_status": "manual_required",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "quality_note": "BOK 공개 HTML 접근은 가능하나 세부 리포트 게시판 endpoint 확정 전에는 수동/링크 기반으로 표시."
       },
       {
@@ -13715,7 +13715,7 @@
         "source_type": "commentary_no_key_rss",
         "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg",
         "refresh_status": "ok",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "quality_note": "YouTube RSS에서 최신 항목을 자동 수집. commentary source로만 표시."
       },
       {
@@ -13724,11 +13724,65 @@
         "source_type": "manual_real_bookmark_source",
         "source_url": "https://www.tossinvest.com/",
         "refresh_status": "manual_required",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "quality_note": "리포트 전용 공개 endpoint 미확정. 자동 수집을 주장하지 않고 manual_real/bookmark로 시작."
       }
     ],
     "items": [
+      {
+        "source_key": "shuka_world",
+        "source_name": "슈카월드 YouTube RSS",
+        "item_id": "eWecZQo_Hsw",
+        "title": "19년 권력에서 내려간 네타냐후 전 총리",
+        "published_at": "2026-12-15T09:05:39+00:00",
+        "url": "https://www.youtube.com/watch?v=eWecZQo_Hsw",
+        "tags": [
+          "favorite"
+        ],
+        "summary_short": "YouTube RSS 제목 기반 favorite source 항목. 원문 확인 필요.",
+        "related_companies": [],
+        "related_themes": [],
+        "source_type": "commentary_no_key_rss",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
+        "refresh_status": "ok",
+        "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
+      },
+      {
+        "source_key": "shuka_world",
+        "source_name": "슈카월드 YouTube RSS",
+        "item_id": "8v6IGo-qLr8",
+        "title": "머스크가 K-주식시장에서 배워야 하는 것",
+        "published_at": "2026-12-14T09:23:13+00:00",
+        "url": "https://www.youtube.com/watch?v=8v6IGo-qLr8",
+        "tags": [
+          "favorite"
+        ],
+        "summary_short": "YouTube RSS 제목 기반 favorite source 항목. 원문 확인 필요.",
+        "related_companies": [],
+        "related_themes": [],
+        "source_type": "commentary_no_key_rss",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
+        "refresh_status": "ok",
+        "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
+      },
+      {
+        "source_key": "shuka_world",
+        "source_name": "슈카월드 YouTube RSS",
+        "item_id": "rf4jGjNm0H8",
+        "title": "확실하게 망한 것 같은 글로벌 조별과제",
+        "published_at": "2026-12-12T11:38:50+00:00",
+        "url": "https://www.youtube.com/watch?v=rf4jGjNm0H8",
+        "tags": [
+          "favorite"
+        ],
+        "summary_short": "YouTube RSS 제목 기반 favorite source 항목. 원문 확인 필요.",
+        "related_companies": [],
+        "related_themes": [],
+        "source_type": "commentary_no_key_rss",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
+        "refresh_status": "ok",
+        "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
+      },
       {
         "source_key": "shuka_world",
         "source_name": "슈카월드 YouTube RSS",
@@ -13743,7 +13797,7 @@
         "related_companies": [],
         "related_themes": [],
         "source_type": "commentary_no_key_rss",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "refresh_status": "ok",
         "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
       },
@@ -13763,7 +13817,7 @@
         ],
         "related_themes": [],
         "source_type": "commentary_no_key_rss",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "refresh_status": "ok",
         "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
       },
@@ -13781,7 +13835,7 @@
         "related_companies": [],
         "related_themes": [],
         "source_type": "commentary_no_key_rss",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "refresh_status": "ok",
         "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
       },
@@ -13799,7 +13853,7 @@
         "related_companies": [],
         "related_themes": [],
         "source_type": "commentary_no_key_rss",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "refresh_status": "ok",
         "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
       },
@@ -13817,61 +13871,7 @@
         "related_companies": [],
         "related_themes": [],
         "source_type": "commentary_no_key_rss",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
-        "refresh_status": "ok",
-        "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
-      },
-      {
-        "source_key": "shuka_world",
-        "source_name": "슈카월드 YouTube RSS",
-        "item_id": "3bq2MlrBKCM",
-        "title": "금이라면 사족을 못쓰는 럼프형",
-        "published_at": "2026-12-08T13:37:42+00:00",
-        "url": "https://www.youtube.com/shorts/3bq2MlrBKCM",
-        "tags": [
-          "favorite"
-        ],
-        "summary_short": "YouTube RSS 제목 기반 favorite source 항목. 원문 확인 필요.",
-        "related_companies": [],
-        "related_themes": [],
-        "source_type": "commentary_no_key_rss",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
-        "refresh_status": "ok",
-        "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
-      },
-      {
-        "source_key": "shuka_world",
-        "source_name": "슈카월드 YouTube RSS",
-        "item_id": "gu9ISODbmKc",
-        "title": "반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인가",
-        "published_at": "2026-12-08T11:13:54+00:00",
-        "url": "https://www.youtube.com/watch?v=gu9ISODbmKc",
-        "tags": [
-          "favorite"
-        ],
-        "summary_short": "YouTube RSS 제목 기반 favorite source 항목. 원문 확인 필요.",
-        "related_companies": [],
-        "related_themes": [],
-        "source_type": "commentary_no_key_rss",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
-        "refresh_status": "ok",
-        "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
-      },
-      {
-        "source_key": "shuka_world",
-        "source_name": "슈카월드 YouTube RSS",
-        "item_id": "6aMlCrVpMMQ",
-        "title": "$☆♤ 합법 미국 놀이터 23시간 개장 ♤☆$",
-        "published_at": "2026-12-07T03:38:19+00:00",
-        "url": "https://www.youtube.com/watch?v=6aMlCrVpMMQ",
-        "tags": [
-          "favorite"
-        ],
-        "summary_short": "YouTube RSS 제목 기반 favorite source 항목. 원문 확인 필요.",
-        "related_companies": [],
-        "related_themes": [],
-        "source_type": "commentary_no_key_rss",
-        "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+        "fetched_at": "2026-12-15T15:35:11.571432+00:00",
         "refresh_status": "ok",
         "quality_note": "YouTube RSS에서 가져온 해설/동영상 소스이며 공식 수치 원천이 아님."
       }
@@ -13884,8 +13884,8 @@
       "source_type": "real_market_provider",
       "source_name": "Naver Stock index chart API",
       "source_url": "https://m.stock.naver.com/domestic/index/KOSPI",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13894,8 +13894,8 @@
       "source_type": "real_market_provider",
       "source_name": "Naver Stock domestic chart API",
       "source_url": "https://m.stock.naver.com/domestic/stock/005930",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13904,8 +13904,8 @@
       "source_type": "real_market_provider",
       "source_name": "Naver Stock domestic chart API",
       "source_url": "https://m.stock.naver.com/domestic/stock/000660",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13914,8 +13914,8 @@
       "source_type": "real_market_provider",
       "source_name": "Naver Stock domestic chart API",
       "source_url": "https://m.stock.naver.com/domestic/stock/009150",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13924,8 +13924,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/NVDA",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13934,8 +13934,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/AMD",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13944,8 +13944,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/AVGO",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13954,8 +13954,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/MRVL",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13964,8 +13964,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/QCOM",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13974,8 +13974,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/ARM",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13984,8 +13984,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/2330.TW",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -13994,8 +13994,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/TSM",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -14004,8 +14004,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/INTC",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -14014,8 +14014,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/MU",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -14024,8 +14024,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/4062.T",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-14",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -14034,8 +14034,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/3037.TW",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -14044,8 +14044,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/4063.T",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-14",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -14054,8 +14054,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/%5ESOX",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -14064,8 +14064,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/KRW=X",
-      "as_of_date": "2026-12-12",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -14074,8 +14074,8 @@
       "source_type": "real_market_provider",
       "source_name": "Yahoo Finance chart API",
       "source_url": "https://finance.yahoo.com/quote/%5ETNX",
-      "as_of_date": "2026-12-11",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "as_of_date": "2026-12-15",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "실제 외부 소스 응답에서 생성. 투자 판단용 공식 보증 데이터는 아니므로 출처 확인 필요."
     },
     {
@@ -14085,7 +14085,7 @@
       "source_name": "SEC EDGAR companyfacts API",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
       "as_of_date": "2026-10-25",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음."
     },
     {
@@ -14095,7 +14095,7 @@
       "source_name": "SEC EDGAR companyfacts API",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
       "as_of_date": "2026-09-26",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음."
     },
     {
@@ -14105,7 +14105,7 @@
       "source_name": "SEC EDGAR companyfacts API",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
       "as_of_date": "2026-08-02",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음."
     },
     {
@@ -14115,7 +14115,7 @@
       "source_name": "SEC EDGAR companyfacts API",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
       "as_of_date": "2026-09-03",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음."
     },
     {
@@ -14125,7 +14125,7 @@
       "source_name": "SEC EDGAR companyfacts API",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json",
       "as_of_date": "2026-09-27",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음."
     },
     {
@@ -14135,7 +14135,7 @@
       "source_name": "SEC EDGAR companyfacts API",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json",
       "as_of_date": "2026-10-31",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음."
     },
     {
@@ -14145,7 +14145,7 @@
       "source_name": "SEC EDGAR companyfacts API",
       "source_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
       "as_of_date": "2026-09-26",
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "SEC XBRL companyfacts에서 최신 10-Q/10-K USD fact를 선택함. 기업 발표 segment/AI revenue 코멘트와는 다를 수 있음."
     },
     {
@@ -14155,7 +14155,7 @@
       "source_name": "Naver/Yahoo no-key provider basket",
       "source_url": "public/data/dashboard.json#value_chain",
       "as_of_date": null,
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "Naver/Yahoo no-key provider 가격 series에서 대표 ticker 바스켓 수익률을 계산. 점유율/유료 가격은 만들지 않음."
     },
     {
@@ -14165,7 +14165,7 @@
       "source_name": "Naver/Yahoo no-key provider basket",
       "source_url": "public/data/dashboard.json#value_chain",
       "as_of_date": null,
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "Naver/Yahoo no-key provider 가격 series에서 대표 ticker 바스켓 수익률을 계산. 점유율/유료 가격은 만들지 않음."
     },
     {
@@ -14175,7 +14175,7 @@
       "source_name": "Naver/Yahoo no-key provider basket",
       "source_url": "public/data/dashboard.json#value_chain",
       "as_of_date": null,
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "Naver/Yahoo no-key provider 가격 series에서 대표 ticker 바스켓 수익률을 계산. 점유율/유료 가격은 만들지 않음."
     },
     {
@@ -14185,7 +14185,7 @@
       "source_name": "Naver/Yahoo no-key provider basket",
       "source_url": "public/data/dashboard.json#value_chain",
       "as_of_date": null,
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "Naver/Yahoo no-key provider 가격 series에서 대표 ticker 바스켓 수익률을 계산. 점유율/유료 가격은 만들지 않음."
     },
     {
@@ -14195,7 +14195,7 @@
       "source_name": "한국은행 리포트",
       "source_url": "https://www.bok.or.kr/portal/main/main.do",
       "as_of_date": null,
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "BOK 공개 HTML 접근은 가능하나 세부 리포트 게시판 endpoint 확정 전에는 수동/링크 기반으로 표시."
     },
     {
@@ -14205,7 +14205,7 @@
       "source_name": "슈카월드 YouTube RSS",
       "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsJ6RuBiTVWRX156FVbeaGg",
       "as_of_date": null,
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "YouTube RSS에서 최신 항목을 자동 수집. commentary source로만 표시."
     },
     {
@@ -14215,7 +14215,7 @@
       "source_name": "토스증권 리포트",
       "source_url": "https://www.tossinvest.com/",
       "as_of_date": null,
-      "fetched_at": "2026-12-12T11:22:41.515954+00:00",
+      "fetched_at": "2026-12-15T15:35:11.571432+00:00",
       "quality_note": "리포트 전용 공개 endpoint 미확정. 자동 수집을 주장하지 않고 manual_real/bookmark로 시작."
     },
     {
@@ -14237,24 +14237,8 @@
     {
       "id": "KOSPI",
       "name": "KOSPI",
-      "period_change_pct": -5.211,
+      "period_change_pct": -1.7736,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 6869.83,
-          "open": 7127.77,
-          "high": 7216.62,
-          "low": 6788.78,
-          "volume": 402682
-        },
-        {
-          "date": "2026-08-19",
-          "close": 6471.17,
-          "open": 6528.77,
-          "high": 6614.39,
-          "low": 6400.81,
-          "volume": 305840
-        },
         {
           "date": "2026-08-20",
           "close": 6852.58,
@@ -14878,6 +14862,22 @@
           "high": 5192.66,
           "low": 5064.08,
           "volume": 213598
+        },
+        {
+          "date": "2026-12-14",
+          "close": 5131.24,
+          "open": 5163.16,
+          "high": 5192.72,
+          "low": 5115.62,
+          "volume": 185555
+        },
+        {
+          "date": "2026-12-15",
+          "close": 5010.04,
+          "open": 5105.12,
+          "high": 5105.4,
+          "low": 4899.99,
+          "volume": 232421
         }
       ],
       "currency": "KRW"
@@ -14885,24 +14885,8 @@
     {
       "id": "005930",
       "name": "삼성전자",
-      "period_change_pct": -13.0751,
+      "period_change_pct": -11.7949,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 268500.0,
-          "open": 283000.0,
-          "high": 288000.0,
-          "low": 265000.0,
-          "volume": 24464621
-        },
-        {
-          "date": "2026-08-19",
-          "close": 247500.0,
-          "open": 251500.0,
-          "high": 254500.0,
-          "low": 246500.0,
-          "volume": 22788552
-        },
         {
           "date": "2026-08-20",
           "close": 271000.0,
@@ -15525,7 +15509,23 @@
           "open": 178300.0,
           "high": 179900.0,
           "low": 175900.0,
-          "volume": 15503991
+          "volume": 15840719
+        },
+        {
+          "date": "2026-12-14",
+          "close": 175200.0,
+          "open": 179700.0,
+          "high": 180300.0,
+          "low": 174800.0,
+          "volume": 15354220
+        },
+        {
+          "date": "2026-12-15",
+          "close": 172000.0,
+          "open": 174500.0,
+          "high": 176400.0,
+          "low": 169400.0,
+          "volume": 20761068
         }
       ],
       "currency": "KRW"
@@ -15533,24 +15533,8 @@
     {
       "id": "000660",
       "name": "SK하이닉스",
-      "period_change_pct": -3.7873,
+      "period_change_pct": 2.8623,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 1662000.0,
-          "open": 1736000.0,
-          "high": 1792000.0,
-          "low": 1640000.0,
-          "volume": 5139000
-        },
-        {
-          "date": "2026-08-19",
-          "close": 1500000.0,
-          "open": 1545000.0,
-          "high": 1559000.0,
-          "low": 1486000.0,
-          "volume": 4223067
-        },
         {
           "date": "2026-08-20",
           "close": 1691000.0,
@@ -16173,7 +16157,23 @@
           "open": 1189000.0,
           "high": 1198000.0,
           "low": 1163000.0,
-          "volume": 2985319
+          "volume": 3025740
+        },
+        {
+          "date": "2026-12-14",
+          "close": 1187000.0,
+          "open": 1202000.0,
+          "high": 1223000.0,
+          "low": 1184000.0,
+          "volume": 2566726
+        },
+        {
+          "date": "2026-12-15",
+          "close": 1150000.0,
+          "open": 1181000.0,
+          "high": 1187000.0,
+          "low": 1115000.0,
+          "volume": 3323102
         }
       ],
       "currency": "KRW"
@@ -16181,24 +16181,8 @@
     {
       "id": "009150",
       "name": "삼성전기",
-      "period_change_pct": 4.811,
+      "period_change_pct": 16.4313,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 1440000.0,
-          "open": 1574000.0,
-          "high": 1595000.0,
-          "low": 1422000.0,
-          "volume": 1080935
-        },
-        {
-          "date": "2026-08-19",
-          "close": 1387000.0,
-          "open": 1357000.0,
-          "high": 1431000.0,
-          "low": 1350000.0,
-          "volume": 739938
-        },
         {
           "date": "2026-08-20",
           "close": 1396000.0,
@@ -16821,7 +16805,23 @@
           "open": 910000.0,
           "high": 917000.0,
           "low": 891000.0,
-          "volume": 548169
+          "volume": 548283
+        },
+        {
+          "date": "2026-12-14",
+          "close": 907000.0,
+          "open": 916000.0,
+          "high": 924000.0,
+          "low": 904000.0,
+          "volume": 282448
+        },
+        {
+          "date": "2026-12-15",
+          "close": 907000.0,
+          "open": 907000.0,
+          "high": 925000.0,
+          "low": 873000.0,
+          "volume": 512588
         }
       ],
       "currency": "KRW"
@@ -16829,24 +16829,8 @@
     {
       "id": "NVDA",
       "name": "NVIDIA",
-      "period_change_pct": -26.593,
+      "period_change_pct": -25.8397,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 216.85000610351562,
-          "open": 218.36000061035156,
-          "high": 219.86000061035156,
-          "low": 215.66000366210938,
-          "volume": 92457000
-        },
-        {
-          "date": "2026-08-21",
-          "close": 214.72000122070312,
-          "open": 218.4199981689453,
-          "high": 218.74000549316406,
-          "low": 214.5,
-          "volume": 98869300
-        },
         {
           "date": "2026-08-24",
           "close": 208.47999572753906,
@@ -17469,7 +17453,23 @@
           "open": 125.3499984741211,
           "high": 128.9199981689453,
           "low": 123.87999725341797,
-          "volume": 272607300
+          "volume": 273610100
+        },
+        {
+          "date": "2026-12-14",
+          "close": 123.62000274658203,
+          "open": 127.30999755859375,
+          "high": 129.6699981689453,
+          "low": 123.54000091552734,
+          "volume": 211739500
+        },
+        {
+          "date": "2026-12-15",
+          "close": 120.7699966430664,
+          "open": 123.1500015258789,
+          "high": 123.56500244140625,
+          "low": 119.77999877929688,
+          "volume": 87713067
         }
       ],
       "currency": "USD"
@@ -17477,24 +17477,8 @@
     {
       "id": "AMD",
       "name": "AMD",
-      "period_change_pct": -23.9863,
+      "period_change_pct": -23.4763,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 469.4599914550781,
-          "open": 465.6700134277344,
-          "high": 475.5299987792969,
-          "low": 460.2699890136719,
-          "volume": 15178900
-        },
-        {
-          "date": "2026-08-21",
-          "close": 473.25,
-          "open": 476.5,
-          "high": 477.3599853515625,
-          "low": 462.1099853515625,
-          "volume": 14343900
-        },
         {
           "date": "2026-08-24",
           "close": 456.75,
@@ -18117,7 +18101,23 @@
           "open": 408.45001220703125,
           "high": 424.3999938964844,
           "low": 402.69000244140625,
-          "volume": 24085700
+          "volume": 24149600
+        },
+        {
+          "date": "2026-12-14",
+          "close": 408.5,
+          "open": 417.7200012207031,
+          "high": 438.9800109863281,
+          "low": 407.7799987792969,
+          "volume": 22492400
+        },
+        {
+          "date": "2026-12-15",
+          "close": 408.6824951171875,
+          "open": 410.95001220703125,
+          "high": 420.4700012207031,
+          "low": 403.6878967285156,
+          "volume": 6303770
         }
       ],
       "currency": "USD"
@@ -18125,24 +18125,8 @@
     {
       "id": "AVGO",
       "name": "Broadcom",
-      "period_change_pct": 1.6164,
+      "period_change_pct": 1.7348,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 364.0299987792969,
-          "open": 364.3900146484375,
-          "high": 367.1199951171875,
-          "low": 362.25,
-          "volume": 19729800
-        },
-        {
-          "date": "2026-08-21",
-          "close": 368.45001220703125,
-          "open": 370.69000244140625,
-          "high": 375.1300048828125,
-          "low": 365.04998779296875,
-          "volume": 19037100
-        },
         {
           "date": "2026-08-24",
           "close": 358.760009765625,
@@ -18765,7 +18749,23 @@
           "open": 330.0199890136719,
           "high": 353.2200012207031,
           "low": 329.5,
-          "volume": 59564400
+          "volume": 59654300
+        },
+        {
+          "date": "2026-12-14",
+          "close": 348.1199951171875,
+          "open": 353.0199890136719,
+          "high": 366.1700134277344,
+          "low": 348.07000732421875,
+          "volume": 36407100
+        },
+        {
+          "date": "2026-12-15",
+          "close": 353.0299987792969,
+          "open": 351.9700012207031,
+          "high": 359.2200012207031,
+          "low": 350.0450134277344,
+          "volume": 6015904
         }
       ],
       "currency": "USD"
@@ -18773,24 +18773,8 @@
     {
       "id": "2330.TW",
       "name": "TSMC",
-      "period_change_pct": -14.1026,
+      "period_change_pct": -9.7065,
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 2380.0,
-          "open": 2415.0,
-          "high": 2415.0,
-          "low": 2375.0,
-          "volume": 17294892
-        },
-        {
-          "date": "2026-08-19",
-          "close": 2350.0,
-          "open": 2340.0,
-          "high": 2355.0,
-          "low": 2335.0,
-          "volume": 20098985
-        },
         {
           "date": "2026-08-20",
           "close": 2375.0,
@@ -19414,6 +19398,22 @@
           "high": 2035.0,
           "low": 2000.0,
           "volume": 32852446
+        },
+        {
+          "date": "2026-12-14",
+          "close": 2050.0,
+          "open": 2045.0,
+          "high": 2080.0,
+          "low": 2030.0,
+          "volume": 26770209
+        },
+        {
+          "date": "2026-12-15",
+          "close": 2000.0,
+          "open": 2000.0,
+          "high": 2015.0,
+          "low": 1995.0,
+          "volume": 35017869
         }
       ],
       "currency": "TWD"
@@ -19421,24 +19421,8 @@
     {
       "id": "MU",
       "name": "Micron",
-      "period_change_pct": -6.7238,
+      "period_change_pct": -2.447,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 974.3300170898438,
-          "open": 935.010009765625,
-          "high": 977.280029296875,
-          "low": 929.0700073242188,
-          "volume": 25212200
-        },
-        {
-          "date": "2026-08-21",
-          "close": 966.780029296875,
-          "open": 989.6799926757812,
-          "high": 989.9600219726562,
-          "low": 958.260009765625,
-          "volume": 21823400
-        },
         {
           "date": "2026-08-24",
           "close": 910.4299926757812,
@@ -20061,7 +20045,23 @@
           "open": 727.780029296875,
           "high": 764.4199829101562,
           "low": 719.5599975585938,
-          "volume": 43327400
+          "volume": 43519000
+        },
+        {
+          "date": "2026-12-14",
+          "close": 739.6500244140625,
+          "open": 765.260009765625,
+          "high": 806.3400268554688,
+          "low": 738.27001953125,
+          "volume": 41796200
+        },
+        {
+          "date": "2026-12-15",
+          "close": 759.2650146484375,
+          "open": 757.5499877929688,
+          "high": 775.4000244140625,
+          "low": 754.0,
+          "volume": 12636622
         }
       ],
       "currency": "USD"
@@ -20069,24 +20069,8 @@
     {
       "id": "^SOX",
       "name": "SOX 지수",
-      "period_change_pct": -13.2171,
+      "period_change_pct": -11.9535,
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 11800.01953125,
-          "open": 11762.1103515625,
-          "high": 11863.7197265625,
-          "low": 11649.4697265625,
-          "volume": 0
-        },
-        {
-          "date": "2026-08-21",
-          "close": 11740.3701171875,
-          "open": 11901.7900390625,
-          "high": 11943.9599609375,
-          "low": 11631.7197265625,
-          "volume": 0
-        },
         {
           "date": "2026-08-24",
           "close": 11423.169921875,
@@ -20710,6 +20694,22 @@
           "high": 9218.099609375,
           "low": 8822.3701171875,
           "volume": 0
+        },
+        {
+          "date": "2026-12-14",
+          "close": 8886.080078125,
+          "open": 9160.5595703125,
+          "high": 9385.2802734375,
+          "low": 8883.33984375,
+          "volume": 0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 8933.4755859375,
+          "open": 8998.4833984375,
+          "high": 9122.5078125,
+          "low": 8886.2705078125,
+          "volume": 0
         }
       ],
       "currency": "USD"
@@ -20720,35 +20720,35 @@
       "id": "fabless_ai",
       "label": "팹리스/AI 칩 모멘텀",
       "status": "red",
-      "reason": "최근 1개월 거래일 기준 -26.6%",
+      "reason": "최근 1개월 거래일 기준 -25.8%",
       "source_dependency": "NVDA"
     },
     {
       "id": "foundry",
       "label": "파운드리 모멘텀",
       "status": "red",
-      "reason": "최근 1개월 거래일 기준 -14.1%",
+      "reason": "최근 1개월 거래일 기준 -9.7%",
       "source_dependency": "2330.TW"
     },
     {
       "id": "korea_memory_price",
       "label": "한국 메모리 주가 모멘텀",
       "status": "yellow",
-      "reason": "최근 1개월 거래일 기준 -3.8%",
+      "reason": "최근 1개월 거래일 기준 2.9%",
       "source_dependency": "000660"
     },
     {
       "id": "substrate_materials",
       "label": "기판/소재 모멘텀",
-      "status": "yellow",
-      "reason": "최근 1개월 거래일 기준 4.8%",
+      "status": "green",
+      "reason": "최근 1개월 거래일 기준 +16.4%",
       "source_dependency": "009150"
     },
     {
       "id": "usdkrw",
       "label": "환율(USD/KRW)",
       "status": "yellow",
-      "reason": "최근 1개월 거래일 기준 -0.8%",
+      "reason": "최근 1개월 거래일 기준 0.5%",
       "source_dependency": "KRW=X"
     },
     {
